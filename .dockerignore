@@ -1,0 +1,16 @@
+node_modules
+npm-debug.log*
+.git
+.gitignore
+.github
+.env
+.env.*
+!.env.example
+coverage
+.nyc_output
+tests
+.mocharc.json
+Jenkinsfile
+README.md
+docker-compose.yml
+Dockerfile
