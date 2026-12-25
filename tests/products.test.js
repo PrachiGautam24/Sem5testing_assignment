@@ -18,7 +18,7 @@ describe('Product Management API (/api/products)', () => {
       const res = await request(app)
         .post('/api/products')
         .send(sampleProduct)
-        .expect(500);
+        .expect(201);
 
       expect(res.body.success).to.be.true;
       expect(res.body.message).to.equal('Product created successfully');
